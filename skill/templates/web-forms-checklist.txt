@@ -1,0 +1,26 @@
+WEB-FORM / IN-APP REPORTS (no email - submit manually, ~5 min). These block the URL in browsers
+and feed law enforcement.
+
+Paste these indicators into each:
+  Phishing URL:  {{LURE_URL}}
+  Also:          {{DOMAIN}} , {{EXTRA_SUBDOMAINS}}
+  Backend:       {{BACKEND}}
+  Host IP:       {{HOST_IP}} ({{HOST_PROVIDER}})
+  Brand abused:  {{IMPERSONATED_BRAND}}
+  Type:          {{SCAM_TYPE}}
+
+1) Google Safe Browsing  https://safebrowsing.google.com/safebrowsing/report_phish/
+2) PhishTank             https://phishtank.org/  (Add a Phish)
+3) Microsoft SmartScreen https://www.microsoft.com/en-us/wdsi/support/report-unsafe-site
+4) Netcraft              https://report.netcraft.com/report
+5) LinkedIn              message ... -> Report -> "Scam, phishing or spam"; profile -> Report/Block
+6) FBI IC3               https://www.ic3.gov/  (crypto / cross-border)
+7) National CERT         your country's CERT (Croatia: incident@cert.hr)
+
+Log the date/time of each submission below:
+- [ ] Safe Browsing  _____
+- [ ] PhishTank      _____
+- [ ] SmartScreen    _____
+- [ ] Netcraft       _____
+- [ ] LinkedIn       _____
+- [ ] IC3            _____

@@ -1,0 +1,28 @@
+MESSAGE TO THE SCAMMER (optional, last step)
+
+=== Read first ===
+- Send only AFTER the abuse reports are filed. Warning them first makes them rotate everything.
+- Silent is stronger: letting their stack drop with no warning hurts more than any message.
+- Send once. Do not get baited into a back-and-forth.
+- Cold facts, no threats. Reciting their own infrastructure is what unsettles them; empty threats
+  tell them you have nothing.
+
+=== Template (fill the {{...}}) ===
+
+I know exactly what this is, and I know exactly what you left behind.
+
+{{DOMAIN}}, registered {{CREATED_DATE}} through {{REGISTRAR}}. Registrant {{REGISTRANT_EMAIL}},
+phone {{REGISTRANT_PHONE}}. Front end on {{HOST_PROVIDER}} ({{HOST_PTR}}). Your backend is {{BACKEND}}.
+Your data relay is {{RELAY_IDS}}, dropping to {{RELAY_DESTINATION}}. You hardcoded {{IMPERSONATED_BRAND}}
+into the page to borrow a real company's name.
+
+None of that is anonymous. WHOIS is archived permanently. Every host keeps access logs. The reports
+are already filed - {{REPORTED_TO}}. The infrastructure is coming down. The paper trail does not.
+
+The people running operations like this burn their own the second it gets hot. You are the disposable
+layer - you take the exposure, they keep the wallet. That is how every one of these ends.
+
+You can clearly build. There is real money in building things that aren't stolen, and nobody comes for
+you in the night for it. Walk away while walking away is still the worst thing that happens to you.
+
+This is the only message you get from me.

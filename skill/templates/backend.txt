@@ -1,0 +1,21 @@
+To: abuse@{{BACKEND_PROVIDER}}
+Subject: Abuse report - phishing backend {{BACKEND}}
+
+Hello {{BACKEND_PROVIDER}} Trust & Safety,
+
+A service hosted on your platform is the backend for a phishing / fraud operation.
+
+Indicator:
+- {{BACKEND}} {{BACKEND_LIVE_PROOF}}
+
+Context:
+- The frontend ({{DOMAIN}}) impersonates {{IMPERSONATED_BRAND}} and is distributed via {{DELIVERY_CHANNEL}}.
+- The frontend code hardcodes {{BACKEND}} as its backend.
+{{ONE_LINE_WHAT_IT_DOES}}
+
+Request: please investigate and suspend the service for violating your acceptable use policy
+(phishing / fraud infrastructure). A full evidence report is attached.
+
+Thank you,
+{{YOUR_NAME}}
+{{YOUR_EMAIL}}

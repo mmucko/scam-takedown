@@ -1,0 +1,27 @@
+To: abuse@{{HOST_PROVIDER}}
+Subject: Abuse report - phishing site on {{HOST_IP}} ({{DOMAIN}})
+
+Hello {{HOST_PROVIDER}} Abuse Team,
+
+I am reporting a phishing / fraud site hosted on your infrastructure.
+
+Hosted on your network:
+- Domain(s): {{DOMAIN}} {{EXTRA_SUBDOMAINS}}
+- IP: {{HOST_IP}} (PTR: {{HOST_PTR}})
+- Web server: {{WEB_SERVER}}
+
+What it does:
+{{ONE_LINE_WHAT_IT_DOES}}
+- Lure URL: {{LURE_URL}}
+- Backend: {{BACKEND}}
+
+Registration:
+- Created {{CREATED_DATE}}; Registrar: {{REGISTRAR}}
+- Registrant: {{REGISTRANT_EMAIL}} / {{REGISTRANT_PHONE}}
+
+Request: please investigate and suspend the site/account for violating your acceptable use policy
+(phishing, fraud, malware distribution). A full evidence report is attached.
+
+Thank you,
+{{YOUR_NAME}}
+{{YOUR_EMAIL}}

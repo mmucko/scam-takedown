@@ -1,0 +1,7 @@
+# local recon output
+recon-*/
+out/
+*.local
+
+# OS
+.DS_Store

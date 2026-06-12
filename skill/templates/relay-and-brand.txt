@@ -1,0 +1,21 @@
+### EMAIL RELAY (e.g. EmailJS / Formspree) - use their WEB CONTACT FORM, do not guess an address
+Channel: {{RELAY_CONTACT_FORM}}
+
+Message:
+An account on your platform is used as the data-capture relay for a phishing site.
+Account indicators (from the site's public JavaScript): {{RELAY_IDS}} -> {{RELAY_DESTINATION}}
+The site {{DOMAIN}} impersonates {{IMPERSONATED_BRAND}} and harvests victim data through your platform.
+Please investigate and suspend the account for violating your acceptable use policy (phishing).
+- {{YOUR_NAME}} ({{YOUR_EMAIL}})
+
+---
+
+### IMPERSONATED BRAND - use their CONTACT FORM / Discord / X, do not guess legal@/support@
+Channels: {{BRAND_CONTACT_FORM}} | Discord {{BRAND_DISCORD}} | X {{BRAND_X}}
+
+Message:
+Your company name is being used in a phishing / fake-recruitment scam, so you can warn your community
+and pursue takedown. A LinkedIn/email account claims to hire for "{{FAKE_ROLE}}" at {{IMPERSONATED_BRAND}}
+and directs victims to {{LURE_URL}}. That site ({{DOMAIN}}, registered {{CREATED_DATE}}) is not affiliated
+with you. I have separately reported it to the host, registrar, backend host and anti-phishing feeds.
+- {{YOUR_NAME}} ({{YOUR_EMAIL}})

@@ -1,0 +1,26 @@
+To: {{REGISTRAR_ABUSE_EMAIL}}
+Subject: Abuse report + WHOIS inaccuracy - {{DOMAIN}} (phishing, falsified registrant)
+
+Hello {{REGISTRAR}} Abuse Team,
+
+I am reporting a domain registered through you that is used for phishing / fraud, and whose
+registrant data appears falsified.
+
+Domain: {{DOMAIN}}
+- Created {{CREATED_DATE}}
+- Registrant: {{REGISTRANT_NAME}}, {{REGISTRANT_ADDRESS}} (address/name appear fabricated)
+- Registrant email: {{REGISTRANT_EMAIL}}; phone {{REGISTRANT_PHONE}}
+
+Abuse:
+{{ONE_LINE_WHAT_IT_DOES}}
+- Lure URL: {{LURE_URL}}
+
+Requests:
+1. Suspend {{DOMAIN}} for use in phishing / fraud.
+2. Treat this as a WHOIS inaccuracy complaint; the registrant identity/address appears false.
+
+A full evidence report is attached.
+
+Thank you,
+{{YOUR_NAME}}
+{{YOUR_EMAIL}}
